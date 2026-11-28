@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": "minecraft:diamond",
+    "T": "tienkhi:linh_thach",
+    "E": "minecraft:emerald",
+    "L": "minecraft:lapis_lazuli",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "DTE",
+    "LSL",
+    " S "
+  ],
+  "result": { "id": "tienkhi:ice_cloud_pickaxe", "count": 1 }
+}
